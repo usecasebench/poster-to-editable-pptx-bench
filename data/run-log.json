@@ -1,0 +1,256 @@
+{
+ "benchmark": "poster-to-editable-pptx",
+ "tested_date": "2026-12-19",
+ "scored_date": "2026-12-26",
+ "prompt": "The uploaded image is a single 3-column x 2-row high-density editorial carousel collage containing 6 numbered poster cards (01 to 06) in mixed Malayalam and English for an artisan design festival (KOCHI CRAFT LAB). Each card uses a distinct multi-layer layout: Card 01 cover with date stamp and 3 metric pills, Card 02 pottery workshop with pinned time note and ₹450 price badge, Card 03 block printing with a 3-step visual workflow (1. Carve -> 2. Dip -> 3. Stamp), Card 04 coffee bar with a 3-item rupee price menu, Card 05 dark-indigo night theme inversion with a 2-row event schedule table, and Card 06 dual-tier tickets (DAY PASS ₹299 & WEEKEND ₹499) with a FREE TOTE! starburst callout. Split this composite image into exactly 6 separate, fully editable presentation slides in reading order (01 through 06). Reconstruct all layouts, color inversions, menus, tables, process arrows, badges, and illustrations as native editable slide elements rather than cropping raster slices. Preserve every Malayalam string, English label, rupee amount, and time slot accurately. Output format: Portrait 9:16 aspect ratio, exactly 6 separate slides, with text, badges, menus, schedules, and illustrations reconstructed as independently editable elements.",
+ "maximums": {
+  "picture": 50,
+  "editable": 20,
+  "text": 10,
+  "portrait": 10,
+  "delivery": 10
+ },
+ "judges": "three separate Claude sub-agents, names and corner marks hidden, order shuffled",
+ "runs": [
+  {
+   "tool": "Gamma 5",
+   "tier": "free",
+   "generation_seconds": 140,
+   "credits_used": 247,
+   "credits_before": 400,
+   "checks": {
+    "edit": {
+     "typed": 35,
+     "menu": "table",
+     "schedule": "table",
+     "art": "whole"
+    },
+    "english_ok": 29,
+    "malayalam_ok": 5,
+    "pages": 6,
+    "ratio": 0.563,
+    "mark": "removable"
+   },
+   "scores": {
+    "picture": 34,
+    "editable": 17,
+    "text": 9,
+    "portrait": 10,
+    "delivery": 9
+   },
+   "total": 79,
+   "picture_items_of_10": {
+    "illustration": 8.5,
+    "style": 5.5,
+    "layout": 6,
+    "clean": 7.5
+   },
+   "picture_by_judge_of_40": [
+    28.5,
+    27.0,
+    27.5
+   ],
+   "judge_notes_zh": [
+    "六页都有完整细腻的油画感插图，第2页陶艺师和第6页印花手提袋很出彩，但图片都是规整矩形，配平涂色块和普通字体，缺少笔刷、胶带和拼贴层次。第3页中下部和第5页底部空白偏大，第4页价格列没有靠右对齐，胶囊内文字偏上，各页编号样式大小不一；文字基本没有遮挡或重复。",
+    "六页都有完整精细的油画感插图，如第2页陶匠、第5页吉他与渔网、第6页手提袋，但都是规整的矩形图，配纯色底和平面斜条标题，没有纸纹、笔刷和拼贴层次。第3页编号方块过大且中下部空旷，第4页价格列没有靠右对齐，各页编号样式不一，胶囊内文字偏上；第1、5页图内招牌文字在边缘被切。",
+    "六页都有丰富的油画感插图，但都装在规整的矩形框里，配平涂色条和普通字体，缺少拼贴层次和纸张肌理。03中下部和05底部空白大，编号框大小样式不一，药丸按钮里的文字偏上；01右侧“FORT”招牌和05右侧黑板字被图片边缘切断。"
+   ],
+   "totals_under_earlier_standards": [
+    91,
+    87,
+    88
+   ]
+  },
+  {
+   "tool": "Manus 2.0",
+   "tier": "free",
+   "generation_seconds": 840,
+   "credits_used": 197,
+   "credits_before": 1300,
+   "checks": {
+    "edit": {
+     "typed": 35,
+     "menu": "text",
+     "schedule": "table",
+     "art": "parts"
+    },
+    "english_ok": 29,
+    "malayalam_ok": 5,
+    "pages": 6,
+    "ratio": 0.562,
+    "mark": "none"
+   },
+   "scores": {
+    "picture": 25,
+    "editable": 19,
+    "text": 9,
+    "portrait": 10,
+    "delivery": 10
+   },
+   "total": 73,
+   "picture_items_of_10": {
+    "illustration": 3.5,
+    "style": 3.5,
+    "layout": 5.5,
+    "clean": 7.5
+   },
+   "picture_by_judge_of_40": [
+    20.0,
+    20.5,
+    20.5
+   ],
+   "judge_notes_zh": [
+    "插图全是扁平几何色块：第2页没有拉坯的双手，只剩几个罐子；第4页的咖啡和面包、第5页的吉他和鼓都很简陋，也没有笔刷、纸张肌理和拼贴层次。第6页的 FREE TOTE 变成一个黄色方块，紧贴标志下划线，第5、6页标题条偏左，与居中的正文不齐。",
+    "插图全是简单扁平几何形，第2页没有拉坯的手，第4页咖啡杯和面包难以辨认，第5页没有渔网，与原作的手绘质感差距大。版面整齐、文字清楚，但第4、5、6页标题条偏左不对称，第6页 FREE TOTE 只是一个方块并紧贴 logo 下划线，底部小装饰显得多余。",
+    "插图全是扁平几何色块：02没有拉坯的手，04的咖啡杯和面包、05的吉他和鼓都很简陋，也没有纸张肌理和笔刷边缘。版面整齐，但06的“FREE TOTE!”只是一个黄色方块，还压到品牌名下划线，05、06的标题条偏左不居中。"
+   ],
+   "totals_under_earlier_standards": [
+    95,
+    84,
+    66
+   ]
+  },
+  {
+   "tool": "NotebookLM",
+   "tier": "free",
+   "generation_seconds": 155,
+   "credits_used": null,
+   "credits_before": null,
+   "checks": {
+    "edit": {
+     "typed": 0,
+     "menu": "image",
+     "schedule": "image",
+     "art": "flat"
+    },
+    "english_ok": 29,
+    "malayalam_ok": 5,
+    "pages": 6,
+    "ratio": 1.778,
+    "mark": "fixed"
+   },
+   "scores": {
+    "picture": 46,
+    "editable": 0,
+    "text": 9,
+    "portrait": 5,
+    "delivery": 7
+   },
+   "total": 67,
+   "picture_items_of_10": {
+    "illustration": 9.5,
+    "style": 9.5,
+    "layout": 8.0,
+    "clean": 9.5
+   },
+   "picture_by_judge_of_40": [
+    36.0,
+    36.5,
+    36.0
+   ],
+   "judge_notes_zh": [
+    "六页插图都完整精细，第1页的集市、第4页的拉咖啡、第5页的渔网日落与原图同等丰富，笔刷标题条、胶带、撕纸和印章质感也几乎是同一系列。不足是第2、3页内容挤在中间一列，左右留白偏大，第6页底部按钮贴近下边缘。",
+    "六页插图都丰富完整，第1页集市、第4页咖啡与香料、第5页渔网晚霞接近原作水准，笔刷标题、撕纸、胶带、印章和粗体字也很像同一设计师的系列。主要不足是第2、3页内容集中在中间、左右留白较多，第6页底部 Book Now 按钮几乎贴到画面下边缘。",
+    "六页插图都完整细腻，01的市集、04的倒咖啡、05的渔网夕阳与参考图同等丰富，笔刷标题、撕纸、胶带和印章也像同一设计师的系列。不足是02、03内容挤在中间、两侧留白偏大，06底部按钮几乎贴边。"
+   ],
+   "totals_under_earlier_standards": [
+    45,
+    53,
+    58
+   ]
+  },
+  {
+   "tool": "Canva Cora",
+   "tier": "free",
+   "generation_seconds": 95,
+   "credits_used": null,
+   "credits_before": null,
+   "checks": {
+    "edit": {
+     "typed": 32,
+     "menu": "text",
+     "schedule": "table",
+     "art": "crop"
+    },
+    "english_ok": 29,
+    "malayalam_ok": 5,
+    "pages": 6,
+    "ratio": 0.562,
+    "mark": "none"
+   },
+   "scores": {
+    "picture": 21,
+    "editable": 12,
+    "text": 9,
+    "portrait": 10,
+    "delivery": 10
+   },
+   "total": 62,
+   "picture_items_of_10": {
+    "illustration": 6.5,
+    "style": 4.5,
+    "layout": 4.5,
+    "clean": 1.5
+   },
+   "picture_by_judge_of_40": [
+    17.0,
+    16.0,
+    18.0
+   ],
+   "judge_notes_zh": [
+    "插图是原海报的矩形裁片，画质丰富但被切断，外围换成普通无衬线字和纯色块，与原图的手作拼贴感脱节。第2、3、5、6页残留被切掉一半的编号或标志，第4页菜单卡从 Cardamom Bun 处被截断，第1页标签压住原编号；品牌名、时间、票价和 FREE TOTE 多处重复，第6页下半部还很空。",
+    "插图是参考图的矩形裁片，画质丰富但裁切生硬：第1页标签压住原编号且 logo 重复，第2、3页的编号和 logo 被切掉一半，第4页图中菜单被拦腰截断且下方又列一遍。第6页票价和 FREE TOTE 都出现两次，圆章还盖住小图，下半页大片空白；整体是平面色块加无衬线字，缺少原作的笔刷拼贴感。",
+    "插图是参考图的矩形裁片，画质丰富但01的人群和陶罐被裁掉，06缩成小图且手提袋被圆标遮住，其余部分是普通无衬线字加色块，04还换成了深棕底。02、03、05、06图中残留被切断的编号或品牌字，04的价目表被拦腰截断，品牌名、时间、票价和“FREE TOTE!”多处重复出现。"
+   ],
+   "totals_under_earlier_standards": [
+    60,
+    52,
+    41
+   ]
+  },
+  {
+   "tool": "Genspark",
+   "tier": "free",
+   "generation_seconds": 300,
+   "credits_used": null,
+   "credits_before": null,
+   "checks": {
+    "edit": null,
+    "english_ok": 29,
+    "malayalam_ok": 0,
+    "pages": 6,
+    "ratio": 0.562,
+    "mark": null
+   },
+   "scores": {
+    "picture": 15,
+    "editable": 6,
+    "text": 6,
+    "portrait": 10,
+    "delivery": 0
+   },
+   "total": 37,
+   "picture_items_of_10": {
+    "illustration": 3.5,
+    "style": 3,
+    "layout": 3,
+    "clean": 2.5
+   },
+   "picture_by_judge_of_40": [
+    12.5,
+    12.5,
+    12.5
+   ],
+   "judge_notes_zh": [
+    "第2、4、5页用写实照片，第1、3、6页却是粗糙几何图形，第6页的手提袋和对话气泡状票券尤其简陋，整套风格割裂。第2页 LIMITED 30 SEATS 压在人物裤脚和标题条上，价格牌也压住标题条；第4页香料盖住标题、价格贴着卡片边；第5页标题红底条被照片遮住，只露出左边一截。",
+    "插图风格割裂：第1、3、6页是极简几何块，第2、4、5页却是照片式图像，第2页陶匠的腿部和左侧被硬切，也没有转盘。第2页 LIMITED 30 SEATS 压在裤腿和标题条上，价格牌也盖住标题条；第4页香料压住标题文字，第5页红色标题条被图片遮住只露一角，第6页提手与票券重叠。",
+    "插图风格混乱：02、04、05是写实照片，01、03、06却是粗糙几何图形，06的票券像对话气泡，手提袋几乎不成形。02的“LIMITED 30 SEATS”压在人物裤脚和标题条上，价格牌又碰到标题；04的香料盖住“BAR”，05的标题红条被照片挡住只露出一角。"
+   ],
+   "totals_under_earlier_standards": [
+    58,
+    50,
+    40
+   ]
+  }
+ ]
+}
