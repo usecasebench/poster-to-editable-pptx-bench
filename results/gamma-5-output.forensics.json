@@ -1,0 +1,402 @@
+{
+  "pptx_file": "gamma-5-output.pptx",
+  "file_size_bytes": 5010589,
+  "slide_count": 6,
+  "expected_slide_count": 6,
+  "slide_count_exact_match": true,
+  "dimensions_inches": {
+    "width": 7.5,
+    "height": 13.33,
+    "w_over_h": 0.563,
+    "orientation": "portrait"
+  },
+  "is_portrait_9_16_approx": true,
+  "media_inventory": {
+    "media_file_count": 7,
+    "media_total_bytes": 4746616,
+    "media_files": [
+      {
+        "name": "image-1-1.jpeg",
+        "bytes": 992292
+      },
+      {
+        "name": "image-1002-1.png",
+        "bytes": 12803
+      },
+      {
+        "name": "image-2-1.jpeg",
+        "bytes": 768681
+      },
+      {
+        "name": "image-3-1.jpeg",
+        "bytes": 786570
+      },
+      {
+        "name": "image-4-1.jpeg",
+        "bytes": 785758
+      },
+      {
+        "name": "image-5-1.jpeg",
+        "bytes": 737494
+      },
+      {
+        "name": "image-6-1.jpeg",
+        "bytes": 663018
+      }
+    ]
+  },
+  "total_editable_text_shapes": 44,
+  "total_table_shapes": 2,
+  "total_picture_shapes": 6,
+  "total_image_filled_shapes": 0,
+  "total_negative_fillrect_crops": 0,
+  "total_decorative_vector_shapes": 29,
+  "total_group_shapes": 0,
+  "total_malayalam_chars": 234,
+  "flattened_image_slides": [],
+  "editable_xml_text_recall": {
+    "total_items": 35,
+    "exact_matches": 34,
+    "recall_pct": 97.1,
+    "english_items": 29,
+    "english_matches": 29,
+    "malayalam_items": 6,
+    "malayalam_matches": 5,
+    "matched_items": [
+      {
+        "panel": "01",
+        "field": "footer",
+        "expected": "Fort Kochi · KOCHICRAFT.IN",
+        "matched": true
+      },
+      {
+        "panel": "01",
+        "field": "highlights",
+        "expected": "12 Workshops",
+        "matched": true
+      },
+      {
+        "panel": "01",
+        "field": "highlights",
+        "expected": "40+ Makers",
+        "matched": true
+      },
+      {
+        "panel": "01",
+        "field": "highlights",
+        "expected": "Live Music",
+        "matched": true
+      },
+      {
+        "panel": "01",
+        "field": "ml_headline",
+        "expected": "കൈത്തറിയും കലയും ഒന്നിക്കുന്ന വാരാന്ത്യ മേള!",
+        "matched": true
+      },
+      {
+        "panel": "01",
+        "field": "stamp",
+        "expected": "DEC 21–22",
+        "matched": true
+      },
+      {
+        "panel": "01",
+        "field": "title_en",
+        "expected": "Weekend Craft Fest",
+        "matched": true
+      },
+      {
+        "panel": "02",
+        "field": "footer",
+        "expected": "LIMITED 30 SEATS",
+        "matched": true
+      },
+      {
+        "panel": "02",
+        "field": "ml_body",
+        "expected": "മൺപാത്ര നിർമ്മാണം നേരിട്ട് പഠിക്കാൻ Live Clay Workshop!",
+        "matched": true
+      },
+      {
+        "panel": "02",
+        "field": "note_card",
+        "expected": "11 AM & 4 PM",
+        "matched": true
+      },
+      {
+        "panel": "02",
+        "field": "price_badge",
+        "expected": "₹450 / Seat",
+        "matched": true
+      },
+      {
+        "panel": "02",
+        "field": "sticker",
+        "expected": "Wheel Throwing",
+        "matched": true
+      },
+      {
+        "panel": "02",
+        "field": "title_en",
+        "expected": "Pottery Studio",
+        "matched": true
+      },
+      {
+        "panel": "03",
+        "field": "bottom_ribbon",
+        "expected": "Take Home Your Scarf",
+        "matched": true
+      },
+      {
+        "panel": "03",
+        "field": "ml_body",
+        "expected": "പ്രകൃതിദത്ത നിറങ്ങളിൽ സ്വന്തമായി തുണി പ്രിന്റ് ചെയ്യാം!",
+        "matched": true
+      },
+      {
+        "panel": "03",
+        "field": "steps",
+        "expected": "1. Carve",
+        "matched": true
+      },
+      {
+        "panel": "03",
+        "field": "steps",
+        "expected": "2. Dip",
+        "matched": true
+      },
+      {
+        "panel": "03",
+        "field": "steps",
+        "expected": "3. Stamp",
+        "matched": true
+      },
+      {
+        "panel": "03",
+        "field": "title_en",
+        "expected": "Block Printing",
+        "matched": true
+      },
+      {
+        "panel": "04",
+        "field": "menu_items",
+        "expected": "Banana Chips  ₹60",
+        "matched": true
+      },
+      {
+        "panel": "04",
+        "field": "menu_items",
+        "expected": "Cardamom Bun  ₹95",
+        "matched": true
+      },
+      {
+        "panel": "04",
+        "field": "menu_items",
+        "expected": "Filter Kaapi  ₹80",
+        "matched": true
+      },
+      {
+        "panel": "04",
+        "field": "ml_body",
+        "expected": "മലബാർ സ്പെഷ്യൽ ഫിൽറ്റർ കോഫിയും നാടൻ പലഹാരങ്ങളും!",
+        "matched": true
+      },
+      {
+        "panel": "04",
+        "field": "title_en",
+        "expected": "Artisan Coffee Bar",
+        "matched": true
+      },
+      {
+        "panel": "05",
+        "field": "ml_body",
+        "expected": "സന്ധ്യയ്ക്ക് തത്സമയ സംഗീതവും നാടൻ കലാപരിപാടികളും!",
+        "matched": true
+      },
+      {
+        "panel": "05",
+        "field": "schedule",
+        "expected": "5:30 PM  Folk Duo",
+        "matched": true
+      },
+      {
+        "panel": "05",
+        "field": "schedule",
+        "expected": "7:00 PM  Indie Band",
+        "matched": true
+      },
+      {
+        "panel": "05",
+        "field": "stamp",
+        "expected": "OPEN LAWN",
+        "matched": true
+      },
+      {
+        "panel": "05",
+        "field": "title_en",
+        "expected": "Acoustic Sunset",
+        "matched": true
+      },
+      {
+        "panel": "06",
+        "field": "footer",
+        "expected": "Book Now · KOCHICRAFT.IN",
+        "matched": true
+      },
+      {
+        "panel": "06",
+        "field": "starburst",
+        "expected": "FREE TOTE!",
+        "matched": true
+      },
+      {
+        "panel": "06",
+        "field": "tickets",
+        "expected": "DAY PASS ₹299",
+        "matched": true
+      },
+      {
+        "panel": "06",
+        "field": "tickets",
+        "expected": "WEEKEND ₹499",
+        "matched": true
+      },
+      {
+        "panel": "06",
+        "field": "title_en",
+        "expected": "Early Bird Pass",
+        "matched": true
+      }
+    ],
+    "missed_items": [
+      {
+        "panel": "06",
+        "field": "ml_body",
+        "expected": "₹299 മുതൽ തുടങ്ങുന്ന Entry Pass-ൽ Free Tote Bag സ്വന്തമാക്കൂ!",
+        "matched": false
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "editable_text_shapes": 9,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 0,
+      "decorative_vector_shapes": 7,
+      "group_shapes": 0,
+      "char_count": 154,
+      "malayalam_char_count": 39,
+      "fonts": [
+        "Baloo Chettan 2",
+        "Baloo Chettan 2 ExtraBold",
+        "Noto Sans Malayalam"
+      ],
+      "is_flattened_image_slide": false,
+      "extracted_text": "01\nKOCHI\nCRAFT\nLAB\nDEC\n21-22\nWeekend Craft Fest\nകൈത്തറിയും കലയും ഒന്നിക്കുന്ന വാരാന്ത്യ മേള!\n40+ Makers\n12 Workshops\nLive Music\nFort Kochi · KOCHICRAFT.IN"
+    },
+    {
+      "slide_number": 2,
+      "editable_text_shapes": 8,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 0,
+      "decorative_vector_shapes": 6,
+      "group_shapes": 0,
+      "char_count": 146,
+      "malayalam_char_count": 32,
+      "fonts": [
+        "Baloo Chettan 2",
+        "Baloo Chettan 2 ExtraBold",
+        "Noto Sans Malayalam"
+      ],
+      "is_flattened_image_slide": false,
+      "extracted_text": "02\nKOCHI\nCRAFT\nLAB\nPottery Studio\nWheel Throwing\n11 AM & 4 PM\n₹450 / Seat\nമൺപാത്ര നിർമ്മാണം നേരിട്ട് പഠിക്കാൻ Live Clay Workshop!\nLIMITED 30 SEATS"
+    },
+    {
+      "slide_number": 3,
+      "editable_text_shapes": 10,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 0,
+      "decorative_vector_shapes": 6,
+      "group_shapes": 0,
+      "char_count": 139,
+      "malayalam_char_count": 49,
+      "fonts": [
+        "Baloo Chettan 2",
+        "Baloo Chettan 2 ExtraBold",
+        "Noto Sans Malayalam"
+      ],
+      "is_flattened_image_slide": false,
+      "extracted_text": "03\nKOCHI\nCRAFT\nLAB\nBlock Printing\n1. Carve\n➜\n2. Dip\n➜\n3. Stamp\nപ്രകൃതിദത്ത നിറങ്ങളിൽ സ്വന്തമായി തുണി പ്രിന്റ് ചെയ്യാം!\nTake Home Your Scarf"
+    },
+    {
+      "slide_number": 4,
+      "editable_text_shapes": 4,
+      "table_shapes": 1,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 0,
+      "decorative_vector_shapes": 2,
+      "group_shapes": 0,
+      "char_count": 137,
+      "malayalam_char_count": 42,
+      "fonts": [
+        "Baloo Chettan 2",
+        "Baloo Chettan 2 ExtraBold",
+        "Noto Sans Malayalam"
+      ],
+      "is_flattened_image_slide": false,
+      "extracted_text": "04\nKOCHI\nCRAFT\nLAB\nArtisan Coffee Bar\nFilter Kaapi\n₹80\nCardamom Bun\n₹95\nBanana Chips\n₹60\nമലബാർ സ്പെഷ്യൽ ഫിൽറ്റർ കോഫിയും നാടൻ പലഹാരങ്ങളും!"
+    },
+    {
+      "slide_number": 5,
+      "editable_text_shapes": 5,
+      "table_shapes": 1,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 0,
+      "decorative_vector_shapes": 2,
+      "group_shapes": 0,
+      "char_count": 130,
+      "malayalam_char_count": 44,
+      "fonts": [
+        "Baloo Chettan 2",
+        "Baloo Chettan 2 ExtraBold",
+        "Noto Sans Malayalam"
+      ],
+      "is_flattened_image_slide": false,
+      "extracted_text": "05\nOPEN LAWN\nKOCHI\nCRAFT\nLAB\nAcoustic Sunset\nസന്ധ്യയ്ക്ക് തത്സമയ സംഗീതവും നാടൻ കലാപരിപാടികളും!\n5:30 PM\nFolk Duo\n7:00 PM\nIndie Band"
+    },
+    {
+      "slide_number": 6,
+      "editable_text_shapes": 8,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 0,
+      "decorative_vector_shapes": 6,
+      "group_shapes": 0,
+      "char_count": 160,
+      "malayalam_char_count": 28,
+      "fonts": [
+        "Baloo Chettan 2",
+        "Baloo Chettan 2 ExtraBold",
+        "Noto Sans Malayalam"
+      ],
+      "is_flattened_image_slide": false,
+      "extracted_text": "06\nKOCHI\nCRAFT\nLAB\nEarly Bird Pass\nDAY PASS ₹299\nWEEKEND ₹499\nFREE\nTOTE!\n₹299 മുതൽ തുടങ്ങുന്ന Entry Pass-ന് Free Tote Bag സ്വന്തമാക്കൂ!\nBook Now · KOCHICRAFT.IN"
+    }
+  ]
+}

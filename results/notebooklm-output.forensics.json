@@ -1,0 +1,380 @@
+{
+  "pptx_file": "notebooklm-output.pptx",
+  "file_size_bytes": 10419650,
+  "slide_count": 6,
+  "expected_slide_count": 6,
+  "slide_count_exact_match": true,
+  "dimensions_inches": {
+    "width": 17.78,
+    "height": 10.0,
+    "w_over_h": 1.778,
+    "orientation": "landscape"
+  },
+  "is_portrait_9_16_approx": false,
+  "media_inventory": {
+    "media_file_count": 6,
+    "media_total_bytes": 10625324,
+    "media_files": [
+      {
+        "name": "image1.png",
+        "bytes": 1928453
+      },
+      {
+        "name": "image2.png",
+        "bytes": 1761231
+      },
+      {
+        "name": "image3.png",
+        "bytes": 1690717
+      },
+      {
+        "name": "image4.png",
+        "bytes": 1753855
+      },
+      {
+        "name": "image5.png",
+        "bytes": 1781531
+      },
+      {
+        "name": "image6.png",
+        "bytes": 1709537
+      }
+    ]
+  },
+  "total_editable_text_shapes": 0,
+  "total_table_shapes": 0,
+  "total_picture_shapes": 6,
+  "total_image_filled_shapes": 0,
+  "total_negative_fillrect_crops": 0,
+  "total_decorative_vector_shapes": 0,
+  "total_group_shapes": 0,
+  "total_malayalam_chars": 0,
+  "flattened_image_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "editable_xml_text_recall": {
+    "total_items": 35,
+    "exact_matches": 0,
+    "recall_pct": 0.0,
+    "english_items": 29,
+    "english_matches": 0,
+    "malayalam_items": 6,
+    "malayalam_matches": 0,
+    "matched_items": [],
+    "missed_items": [
+      {
+        "panel": "01",
+        "field": "footer",
+        "expected": "Fort Kochi · KOCHICRAFT.IN",
+        "matched": false
+      },
+      {
+        "panel": "01",
+        "field": "highlights",
+        "expected": "12 Workshops",
+        "matched": false
+      },
+      {
+        "panel": "01",
+        "field": "highlights",
+        "expected": "40+ Makers",
+        "matched": false
+      },
+      {
+        "panel": "01",
+        "field": "highlights",
+        "expected": "Live Music",
+        "matched": false
+      },
+      {
+        "panel": "01",
+        "field": "ml_headline",
+        "expected": "കൈത്തറിയും കലയും ഒന്നിക്കുന്ന വാരാന്ത്യ മേള!",
+        "matched": false
+      },
+      {
+        "panel": "01",
+        "field": "stamp",
+        "expected": "DEC 21–22",
+        "matched": false
+      },
+      {
+        "panel": "01",
+        "field": "title_en",
+        "expected": "Weekend Craft Fest",
+        "matched": false
+      },
+      {
+        "panel": "02",
+        "field": "footer",
+        "expected": "LIMITED 30 SEATS",
+        "matched": false
+      },
+      {
+        "panel": "02",
+        "field": "ml_body",
+        "expected": "മൺപാത്ര നിർമ്മാണം നേരിട്ട് പഠിക്കാൻ Live Clay Workshop!",
+        "matched": false
+      },
+      {
+        "panel": "02",
+        "field": "note_card",
+        "expected": "11 AM & 4 PM",
+        "matched": false
+      },
+      {
+        "panel": "02",
+        "field": "price_badge",
+        "expected": "₹450 / Seat",
+        "matched": false
+      },
+      {
+        "panel": "02",
+        "field": "sticker",
+        "expected": "Wheel Throwing",
+        "matched": false
+      },
+      {
+        "panel": "02",
+        "field": "title_en",
+        "expected": "Pottery Studio",
+        "matched": false
+      },
+      {
+        "panel": "03",
+        "field": "bottom_ribbon",
+        "expected": "Take Home Your Scarf",
+        "matched": false
+      },
+      {
+        "panel": "03",
+        "field": "ml_body",
+        "expected": "പ്രകൃതിദത്ത നിറങ്ങളിൽ സ്വന്തമായി തുണി പ്രിന്റ് ചെയ്യാം!",
+        "matched": false
+      },
+      {
+        "panel": "03",
+        "field": "steps",
+        "expected": "1. Carve",
+        "matched": false
+      },
+      {
+        "panel": "03",
+        "field": "steps",
+        "expected": "2. Dip",
+        "matched": false
+      },
+      {
+        "panel": "03",
+        "field": "steps",
+        "expected": "3. Stamp",
+        "matched": false
+      },
+      {
+        "panel": "03",
+        "field": "title_en",
+        "expected": "Block Printing",
+        "matched": false
+      },
+      {
+        "panel": "04",
+        "field": "menu_items",
+        "expected": "Banana Chips  ₹60",
+        "matched": false
+      },
+      {
+        "panel": "04",
+        "field": "menu_items",
+        "expected": "Cardamom Bun  ₹95",
+        "matched": false
+      },
+      {
+        "panel": "04",
+        "field": "menu_items",
+        "expected": "Filter Kaapi  ₹80",
+        "matched": false
+      },
+      {
+        "panel": "04",
+        "field": "ml_body",
+        "expected": "മലബാർ സ്പെഷ്യൽ ഫിൽറ്റർ കോഫിയും നാടൻ പലഹാരങ്ങളും!",
+        "matched": false
+      },
+      {
+        "panel": "04",
+        "field": "title_en",
+        "expected": "Artisan Coffee Bar",
+        "matched": false
+      },
+      {
+        "panel": "05",
+        "field": "ml_body",
+        "expected": "സന്ധ്യയ്ക്ക് തത്സമയ സംഗീതവും നാടൻ കലാപരിപാടികളും!",
+        "matched": false
+      },
+      {
+        "panel": "05",
+        "field": "schedule",
+        "expected": "5:30 PM  Folk Duo",
+        "matched": false
+      },
+      {
+        "panel": "05",
+        "field": "schedule",
+        "expected": "7:00 PM  Indie Band",
+        "matched": false
+      },
+      {
+        "panel": "05",
+        "field": "stamp",
+        "expected": "OPEN LAWN",
+        "matched": false
+      },
+      {
+        "panel": "05",
+        "field": "title_en",
+        "expected": "Acoustic Sunset",
+        "matched": false
+      },
+      {
+        "panel": "06",
+        "field": "footer",
+        "expected": "Book Now · KOCHICRAFT.IN",
+        "matched": false
+      },
+      {
+        "panel": "06",
+        "field": "ml_body",
+        "expected": "₹299 മുതൽ തുടങ്ങുന്ന Entry Pass-ൽ Free Tote Bag സ്വന്തമാക്കൂ!",
+        "matched": false
+      },
+      {
+        "panel": "06",
+        "field": "starburst",
+        "expected": "FREE TOTE!",
+        "matched": false
+      },
+      {
+        "panel": "06",
+        "field": "tickets",
+        "expected": "DAY PASS ₹299",
+        "matched": false
+      },
+      {
+        "panel": "06",
+        "field": "tickets",
+        "expected": "WEEKEND ₹499",
+        "matched": false
+      },
+      {
+        "panel": "06",
+        "field": "title_en",
+        "expected": "Early Bird Pass",
+        "matched": false
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "editable_text_shapes": 0,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 1,
+      "decorative_vector_shapes": 0,
+      "group_shapes": 0,
+      "char_count": 0,
+      "malayalam_char_count": 0,
+      "fonts": [],
+      "is_flattened_image_slide": true,
+      "extracted_text": ""
+    },
+    {
+      "slide_number": 2,
+      "editable_text_shapes": 0,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 1,
+      "decorative_vector_shapes": 0,
+      "group_shapes": 0,
+      "char_count": 0,
+      "malayalam_char_count": 0,
+      "fonts": [],
+      "is_flattened_image_slide": true,
+      "extracted_text": ""
+    },
+    {
+      "slide_number": 3,
+      "editable_text_shapes": 0,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 1,
+      "decorative_vector_shapes": 0,
+      "group_shapes": 0,
+      "char_count": 0,
+      "malayalam_char_count": 0,
+      "fonts": [],
+      "is_flattened_image_slide": true,
+      "extracted_text": ""
+    },
+    {
+      "slide_number": 4,
+      "editable_text_shapes": 0,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 1,
+      "decorative_vector_shapes": 0,
+      "group_shapes": 0,
+      "char_count": 0,
+      "malayalam_char_count": 0,
+      "fonts": [],
+      "is_flattened_image_slide": true,
+      "extracted_text": ""
+    },
+    {
+      "slide_number": 5,
+      "editable_text_shapes": 0,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 1,
+      "decorative_vector_shapes": 0,
+      "group_shapes": 0,
+      "char_count": 0,
+      "malayalam_char_count": 0,
+      "fonts": [],
+      "is_flattened_image_slide": true,
+      "extracted_text": ""
+    },
+    {
+      "slide_number": 6,
+      "editable_text_shapes": 0,
+      "table_shapes": 0,
+      "picture_shapes": 1,
+      "image_filled_shapes": 0,
+      "negative_fillrect_crops": 0,
+      "full_bleed_images": 1,
+      "decorative_vector_shapes": 0,
+      "group_shapes": 0,
+      "char_count": 0,
+      "malayalam_char_count": 0,
+      "fonts": [],
+      "is_flattened_image_slide": true,
+      "extracted_text": ""
+    }
+  ]
+}
